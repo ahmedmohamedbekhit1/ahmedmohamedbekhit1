@@ -1,25 +1,16 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                        HEADER BANNER                          -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════════════════════════════════════════════ --> <!--                        HEADER BANNER                          --> <!-- ═══════════════════════════════════════════════════════════════ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f4c75,100:1b6ca8&height=210&section=header&text=Ahmed%20Mohamed%20Bekhit&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Cloud%20%26%20Zero-Knowledge%20Security%20Architect&descSize=16&descAlignY=58&descColor=58A6FF&animation=fadeIn" width="100%"/>
 <div align="center">
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=780&lines=Architecting+Serverless+AWS+Microservices;Engineering+Zero-Knowledge+Cryptographic+Systems;Building+Cross-Platform+Apps+(Flutter+%7C+Desktop+%7C+CLI);Full-Stack+.NET+%26+FastAPI+Backend+Development)
-<br/>
-![Profile Views](https://komarev.com/ghpvc/?username=ahmedmohamedbekhit1&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-![GitHub followers](https://img.shields.io/github/followers/ahmedmohamedbekhit1?style=for-the-badge&logo=github&color=181717)
-![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
-![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=netlify&logoColor=white)
-![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)
+Typing SVG
+
+
+Profile Views GitHub followers LinkedIn Portfolio Email
 </div>
-<br/>
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      ABOUT & STATS ROW                        -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<table>
-<tr>
-<td width="56%" valign="top">
+
+
+<!-- ═══════════════════════════════════════════════════════════════ --> <!--                      ABOUT & STATS ROW                        --> <!-- ═══════════════════════════════════════════════════════════════ -->
+<table> <tr> <td width="56%" valign="top">
 👨‍💻 Engineering Profile
-```yaml
 name: Ahmed Mohamed Bekhit
 role: Software Engineer
 focus: [Cloud Serverless, Zero-Knowledge Security, Full-Stack]
@@ -28,108 +19,81 @@ university: Alexandria National University
 location: Alexandria, Egypt 🇪🇬
 flagship: K-rypta (Zero-Knowledge Password Manager)
 status: Open to Software & Security Engineering Roles
-```
-Software Engineer specializing in Cloud-Native Serverless Architecture, Zero-Knowledge Cryptography, and Full-Stack & Cross-Platform Systems. I design and ship resilient, security-first applications across AWS microservices (`Lambda`, `API Gateway`, `RDS PostgreSQL`, `DynamoDB`), real-time `WebSockets` & `WebRTC` channels, and native clients (`Flutter`, `FastAPI`, `.NET`, Desktop & CLI).
-</td>
-<td width="44%" valign="top" align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ahmedmohamedbekhit1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=percentile" width="100%"/>
-<br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedmohamedbekhit1&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="100%"/>
-</td>
-</tr>
-</table>
-<br/>
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                         TECH STACK                            -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+Software Engineer specializing in Cloud-Native Serverless Architecture, Zero-Knowledge Cryptography, and Full-Stack & Cross-Platform Systems. I design and ship resilient, security-first applications across AWS microservices (Lambda, API Gateway, RDS PostgreSQL, DynamoDB), real-time WebSockets & WebRTC channels, and native clients (Flutter, FastAPI, .NET, Desktop & CLI).
+</td> <td width="44%" valign="top" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=ahmedmohamedbekhit1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=percentile" width="100%"/> 
+ <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmedmohamedbekhit1&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="100%"/>
+</td> </tr> </table>
+
+
+<!-- ═══════════════════════════════════════════════════════════════ --> <!--                         TECH STACK                            --> <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
 🛠️ Tech Stack & Engineering Arsenal
 </div>
-<table>
-<tr>
-<td align="center" width="33%" valign="top">
+<table> <tr> <td align="center" width="33%" valign="top">
 Languages
-<br/>
-<img src="https://skillicons.dev/icons?i=py,cs,dart,java,js,php,cpp,c&perline=4" />
-</td>
-<td align="center" width="33%" valign="top">
+
+ <img src="https://skillicons.dev/icons?i=py,cs,dart,java,js,php,cpp,c&perline=4" />
+</td> <td align="center" width="33%" valign="top">
 Frameworks & UI
-<br/>
-<img src="https://skillicons.dev/icons?i=fastapi,dotnet,flutter,nodejs,react,html,css,bootstrap&perline=4" />
-</td>
-<td align="center" width="33%" valign="top">
+
+ <img src="https://skillicons.dev/icons?i=fastapi,dotnet,flutter,nodejs,react,html,css,bootstrap&perline=4" />
+</td> <td align="center" width="33%" valign="top">
 Cloud, DBs & Tools
-<br/>
-<img src="https://skillicons.dev/icons?i=aws,postgres,dynamodb,mysql,linux,git,github,postman&perline=4" />
-</td>
-</tr>
-</table>
-<br/>
+
+ <img src="https://skillicons.dev/icons?i=aws,postgres,dynamodb,mysql,linux,git,github,postman&perline=4" />
+</td> </tr> </table>
+
+
 <div align="center">
 Cryptography, Security Protocols & Applied ML
-<br/>
-<img src="https://img.shields.io/badge/AES--256--GCM-0D1117?style=for-the-badge&logo=letsencrypt&logoColor=58A6FF"/>
-<img src="https://img.shields.io/badge/Argon2id-0D1117?style=for-the-badge&logo=keycdn&logoColor=58A6FF"/>
-<img src="https://img.shields.io/badge/Kyber768_PQC-0D1117?style=for-the-badge&logo=shield&logoColor=58A6FF"/>
-<img src="https://img.shields.io/badge/SQLCipher-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/WebRTC_P2P-333333?style=for-the-badge&logo=webrtc&logoColor=white"/>
-<img src="https://img.shields.io/badge/Device--Bound_JWT_(DPoP)-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<br/>
-<img src="https://img.shields.io/badge/Cisco_CCNA-049FD8?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/CyberOps-049FD8?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NetworkX-2C5BB4?style=for-the-badge&logo=networkx&logoColor=white"/>
+
+
+<img src="https://img.shields.io/badge/AES--256--GCM-0D1117?style=for-the-badge&logo=letsencrypt&logoColor=58A6FF"/> <img src="https://img.shields.io/badge/Argon2id-0D1117?style=for-the-badge&logo=keycdn&logoColor=58A6FF"/> <img src="https://img.shields.io/badge/Kyber768_PQC-0D1117?style=for-the-badge&logo=shield&logoColor=58A6FF"/> <img src="https://img.shields.io/badge/SQLCipher-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/> <img src="https://img.shields.io/badge/WebRTC_P2P-333333?style=for-the-badge&logo=webrtc&logoColor=white"/> <img src="https://img.shields.io/badge/Device--Bound_JWT_(DPoP)-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/> 
+ <img src="https://img.shields.io/badge/Cisco_CCNA-049FD8?style=for-the-badge&logo=cisco&logoColor=white"/> <img src="https://img.shields.io/badge/CyberOps-049FD8?style=for-the-badge&logo=cisco&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/NetworkX-2C5BB4?style=for-the-badge&logo=networkx&logoColor=white"/>
 </div>
-<br/>
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                          PROJECTS                             -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+
+
+<!-- ═══════════════════════════════════════════════════════════════ --> <!--                          PROJECTS                             --> <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
 🚀 Featured Engineering Projects
 Production-Grade Cloud Systems · Zero-Knowledge Cryptography · Applied Machine Learning
 </div>
-<br/>
-<table>
-<tr>
-<td colspan="2" valign="top">
+
+
+<table> <tr> <td colspan="2" valign="top">
 🔐 K-rypta — Cloud-Native Zero-Knowledge Password Manager (Flagship Graduation Project)
-`Python (FastAPI, Flet, Click)` `Flutter/Dart` `Node.js` `AWS (Lambda, API Gateway WSS, RDS PostgreSQL, DynamoDB)` `SQLCipher` `WebRTC` `Argon2id` `DPoP`
-> * **Serverless Microservices:** Decoupled `FastAPI` Auth & Sync microservice on AWS Lambda + RDS PostgreSQL paired with a `Node.js` WebSocket signaling service on AWS API Gateway + DynamoDB rate limiting to mitigate MFA fatigue attacks.
-> * **Cross-Platform Event Sourcing:** Ephemeral Event Sourcing Queue syncing encrypted delta batches across **Flutter Mobile**, **Flet Desktop GUI**, **Click CLI**, and **Browser Extension** clients with anti-wipe conflict forking and Google Drive encrypted backups.
-> * **Defense-in-Depth Security:** Local `SQLCipher` (`AES-256-GCM`) vaults, `Argon2id` zero-knowledge auth, hardware-bound JWTs (`DPoP`), RAM memory zeroing with OS biometric enclaves, and `WebRTC` P2P channels for Mesh 2FA device approval.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Python (FastAPI, Flet, Click) Flutter/Dart Node.js AWS (Lambda, API Gateway WSS, RDS PostgreSQL, DynamoDB) SQLCipher WebRTC Argon2id DPoP
+Serverless Microservices: Decoupled FastAPI Auth & Sync microservice on AWS Lambda + RDS PostgreSQL paired with a Node.js WebSocket signaling service on AWS API Gateway + DynamoDB rate limiting to mitigate MFA fatigue attacks.
+Cross-Platform Event Sourcing: Ephemeral Event Sourcing Queue syncing encrypted delta batches across Flutter Mobile, Flet Desktop GUI, Click CLI, and Browser Extension clients with anti-wipe conflict forking and Google Drive encrypted backups.
+Defense-in-Depth Security: Local SQLCipher (AES-256-GCM) vaults, Argon2id zero-knowledge auth, hardware-bound JWTs (DPoP), RAM memory zeroing with OS biometric enclaves, and WebRTC P2P channels for Mesh 2FA device approval.
+</td> </tr> <tr> <td width="50%" valign="top">
 🔑 Post-Quantum Hybrid Cryptography Engine
-`Python` `AES-256-GCM` `RSA-OAEP` `Kyber768` `liboqs` `Makefile`
-> Hybrid encryption pipeline combining classical `RSA-OAEP` and post-quantum `Kyber768` KEM with `AES-256-GCM` payload encryption and automated `Makefile` verification builds.
-<br/>
+Python AES-256-GCM RSA-OAEP Kyber768 liboqs Makefile
+Hybrid encryption pipeline combining classical RSA-OAEP and post-quantum Kyber768 KEM with AES-256-GCM payload encryption and automated Makefile verification builds.
+
+
 🛡️ Stateless JWT RESTful API Service
-`PHP` `MySQL` `JWT` `Bcrypt` `REST APIs` `Postman`
-> Modular REST backend for authenticated user & inventory CRUD operations featuring stateless JWT route-protection middleware, Bcrypt hashing, and automated Postman test suites.
-</td>
-<td width="50%" valign="top">
+PHP MySQL JWT Bcrypt REST APIs Postman
+Modular REST backend for authenticated user & inventory CRUD operations featuring stateless JWT route-protection middleware, Bcrypt hashing, and automated Postman test suites.
+</td> <td width="50%" valign="top">
 🤖 Social Network Bot Detection & Adversarial Robustness
-`Python` `NetworkX` `Scikit-learn` `Pandas` `NumPy`
-> Graph-based ML pipeline extracting structural network centrality features to train a Random Forest classifier achieving **99.59%** baseline accuracy and benchmarking resilience against evasion/poisoning attacks.
-<br/>
+Python NetworkX Scikit-learn Pandas NumPy
+Graph-based ML pipeline extracting structural network centrality features to train a Random Forest classifier achieving 99.59% baseline accuracy and benchmarking resilience against evasion/poisoning attacks.
+
+
 💳 Credit Card Fraud Detection Deep Learning System
-`Python` `PyTorch` `Scikit-learn` `SMOTE` `Matplotlib`
-> Neural network classifier engineered to detect fraudulent financial transactions across severely imbalanced datasets using `SMOTE` oversampling, ROC-AUC evaluation, and precision-recall optimization.
-</td>
-</tr>
-</table>
-<br/>
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                         EXPERIENCE                            -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+Python PyTorch Scikit-learn SMOTE Matplotlib
+Neural network classifier engineered to detect fraudulent financial transactions across severely imbalanced datasets using SMOTE oversampling, ROC-AUC evaluation, and precision-recall optimization.
+</td> </tr> </table>
+
+
+<!-- ═══════════════════════════════════════════════════════════════ --> <!--                         EXPERIENCE                            --> <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
 💼 Experience & Technical Training
 </div>
-<br/>
-```text
+
+
 🟢  Jun 2026 ─────────────── Jul 2026
 │   Coding Instructor · iSchool (MCIT DEMI & DECI Initiatives)
 │   ▸ Delivered programming fundamentals, algorithmic thinking & debugging to youth cohorts
@@ -153,45 +117,34 @@ Production-Grade Cloud Systems · Zero-Knowledge Cryptography · Applied Machine
 🟡  Sep 2022 ─────────────── May 2026
     ICT Tutor · Self-Employed
     ▸ Foundational computing, digital literacy & online safety (Grades 4–6)
-```
-<br/>
+
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedmohamedbekhit1&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true" width="100%"/>
-<br/>
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      CERTIFICATIONS                           -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+
+
+<!-- ═══════════════════════════════════════════════════════════════ --> <!--                      CERTIFICATIONS                           --> <!-- ═══════════════════════════════════════════════════════════════ -->
 <div align="center">
 🏅 Certifications, Honors & Competitions
-<br/>
-<img src="https://img.shields.io/badge/MCIT_Excellence_Award-DEPI_Cybersecurity_Track-FFD700?style=for-the-badge&logo=award&logoColor=black"/>
-<img src="https://img.shields.io/badge/ECPC_2023-Team_Contestant-1F6FEB?style=for-the-badge&logo=codeforces&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_Academy-Cloud_Security_Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
-<br/>
-<img src="https://img.shields.io/badge/Cisco-CCNA_Certified-049FD8?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cisco-CyberOps_Associate-049FD8?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/ITI-Ethical_Hacking_%26_Network_Security-B91C1C?style=for-the-badge&logo=securityscorecard&logoColor=white"/>
+
+
+<img src="https://img.shields.io/badge/MCIT_Excellence_Award-DEPI_Cybersecurity_Track-FFD700?style=for-the-badge&logo=award&logoColor=black"/> <img src="https://img.shields.io/badge/ECPC_2023-Team_Contestant-1F6FEB?style=for-the-badge&logo=codeforces&logoColor=white"/> <img src="https://img.shields.io/badge/AWS_Academy-Cloud_Security_Foundations-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/> 
+ <img src="https://img.shields.io/badge/Cisco-CCNA_Certified-049FD8?style=for-the-badge&logo=cisco&logoColor=white"/> <img src="https://img.shields.io/badge/Cisco-CyberOps_Associate-049FD8?style=for-the-badge&logo=cisco&logoColor=white"/> <img src="https://img.shields.io/badge/ITI-Ethical_Hacking_%26_Network_Security-B91C1C?style=for-the-badge&logo=securityscorecard&logoColor=white"/>
 </div>
-<br/>
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                         CURRENTLY                             -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<table>
-<tr>
-<td align="center" width="33%">
+
+
+<!-- ═══════════════════════════════════════════════════════════════ --> <!--                         CURRENTLY                             --> <!-- ═══════════════════════════════════════════════════════════════ -->
+<table> <tr> <td align="center" width="33%">
 🔭 Building
 Cloud-native serverless architectures & zero-knowledge security tools
-</td>
-<td align="center" width="33%">
+</td> <td align="center" width="33%">
 🌱 Exploring
 Distributed systems engineering, AI security agents & DevSecOps
-</td>
-<td align="center" width="33%">
+</td> <td align="center" width="33%">
 🤝 Open To
 Software Engineer & Security Engineer roles · Open-source collaboration
-</td>
-</tr>
-</table>
-<br/>
+</td> </tr> </table>
+
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f4c75,100:1b6ca8&height=115&section=footer&text=Let's%20architect%20something%20secure%20and%20scalable!&fontSize=22&fontColor=ffffff&animation=fadeIn" width="100%"/>
 <div align="center">
 <sub>Engineered by Ahmed Mohamed Bekhit · Alexandria, Egypt</sub>
