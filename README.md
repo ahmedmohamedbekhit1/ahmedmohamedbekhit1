@@ -2,9 +2,13 @@
 <!--                        HEADER BANNER                          -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f4c75,100:1b6ca8&height=200&section=header&text=Ahmed%20Mohamed%20Bekhit&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Cloud%20%26%20Zero-Knowledge%20Security%20Architect&descSize=15&descAlignY=58&descColor=58A6FF&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f4c75,50:1b6ca8,100:0a1628&height=210&section=header&text=Ahmed%20Mohamed%20Bekhit&fontSize=38&fontColor=ffffff&animation=twinkling" width="100%"/>
 
 <div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&lines=Software+Engineer+%7C+Cloud+%26+Security+Architecture;Zero-Knowledge+Systems+%26+Serverless+AWS;Full-Stack+.NET+%26+FastAPI+Microservices;Cross-Platform+Engineering+(Flutter+%7C+Desktop+%7C+CLI))](https://git.io/typing-svg)
+
+<br/>
 
 [![Profile Views](https://komarev.com/ghpvc/?username=ahmedmohamedbekhit1&label=Profile%20Views&color=0e75b6&style=for-the-badge)](https://github.com/ahmedmohamedbekhit1)
 [![GitHub followers](https://img.shields.io/github/followers/ahmedmohamedbekhit1?style=for-the-badge&logo=github&color=1f6feb)](https://github.com/ahmedmohamedbekhit1?tab=followers)
@@ -286,7 +290,7 @@ Software Engineer & Security Engineer roles · Open-source collaboration
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f4c75,100:1b6ca8&height=115&section=footer&text=Let's%20architect%20something%20secure%20and%20scalable!&fontSize=22&fontColor=ffffff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f4c75,50:1b6ca8,100:0a1628&height=115&section=footer&text=Let's%20architect%20something%20secure%20and%20scalable!&fontSize=22&fontColor=ffffff&animation=twinkling" width="100%"/>
 
 <div align="center">
 
